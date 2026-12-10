@@ -1,14 +1,14 @@
 # Awesome Seedance 2.5 Prompts · Seedance 2.5 提示词库
 
 [![画廊](https://img.shields.io/badge/789%20条提示词%20·%20带成片-F5FF60?labelColor=111)](https://apimodels.app/zh/seedance-2-5-prompts)
-[![一个 API](https://img.shields.io/badge/一个%20API-85%2B%20模型-3158E8)](https://apimodels.app/zh/models)
+[![一个 API](https://img.shields.io/badge/创作室与API-190%2B%20模型-3158E8)](https://apimodels.app/zh/models)
 [![Seedance 2.5](https://img.shields.io/badge/Seedance%202.5%20已上线-%240.120%2F秒起-1f9e5f)](https://apimodels.app/zh/models/seedance-2.5)
 [![参考图](https://img.shields.io/badge/参考图-%240.01%2F张起-8b5cf6)](#参考图总得先有)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 本仓库收录 **789 条 Seedance 2.5 视频提示词**：783 条是 199 位作者在 X 和 Civitai 上公开的原文，逐字全文收录、署名并附原帖链接，另有 6 条是我们根据成片反推的；其中 9 条在下面精选展示，配着各自的成片，另附一份写法指南。
 
-说明：这个合集由 [apimodels.app](https://apimodels.app) 整理，我在这个 API 平台工作。apimodels.app 也提供 [Seedance 2.5 的 API](https://apimodels.app/zh/models/seedance-2.5)，价格和限制见「[在哪能跑这些提示词](#在哪能跑这些提示词)」。带成片、可以直接播放的在线版在 [apimodels.app 的 Seedance 2.5 提示词库](https://apimodels.app/zh/seedance-2-5-prompts)。
+说明：本合集由面向创作者与开发者的多模态创作工作台、MCP 创作室与统一 API 平台 [APIMODELS (`apimodels.app`)](https://apimodels.app/zh) 整理维护，支持在网页工作台、[MCP 创作室（`/zh/mcp`）](https://apimodels.app/zh/mcp) 与统一 API 中运行 [Seedance 2.5](https://apimodels.app/zh/models/seedance-2.5) 及 [阿里 HappyWan / 万相 4.0（至 12/14 官方 9 折 `$0.045/秒` 起，见同题横评）](https://apimodels.app/zh/happywan-vs-seedance-2-5)，价格和限制见「[在哪能跑这些提示词](#在哪能跑这些提示词)」。带成片、可以直接播放的在线版在 [apimodels.app 的 Seedance 2.5 提示词库](https://apimodels.app/zh/seedance-2-5-prompts)。
 
 **[English](./README.md)** · **[看精选的 9 条](./prompts/GALLERY.zh-CN.md)** ·
 **[全部提示词库：789 条](./prompts/LIBRARY.zh-CN.md)** ·

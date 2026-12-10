@@ -1,14 +1,14 @@
 # Awesome Seedance 2.5 Prompts
 
 [![Gallery](https://img.shields.io/badge/Browse%20789%20prompts%20with%20video-F5FF60?labelColor=111)](https://apimodels.app/seedance-2-5-prompts)
-[![One API](https://img.shields.io/badge/One%20API-85%2B%20models-3158E8)](https://apimodels.app/models)
+[![One API](https://img.shields.io/badge/Creator%20Studio%20%26%20API-190%2B%20models-3158E8)](https://apimodels.app/models)
 [![Seedance 2.5](https://img.shields.io/badge/Seedance%202.5%20live-from%20%240.120%2Fs-1f9e5f)](https://apimodels.app/models/seedance-2.5)
 [![Reference images](https://img.shields.io/badge/Reference%20images-from%20%240.01-8b5cf6)](#the-reference-images-have-to-come-from-somewhere)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 Awesome Seedance 2.5 Prompts is a library of **789 Seedance 2.5 video prompts**: 783 published by 199 creators on X and Civitai and quoted in full with credit and a link to the original post, plus 6 reconstructions written by us from finished clips. Nine of them are showcased below next to the clip each produced, followed by a prompting guide.
 
-Disclosure: this collection is curated by [apimodels.app](https://apimodels.app), the API platform I work on. apimodels.app offers [Seedance 2.5 through an API](https://apimodels.app/models/seedance-2.5); prices and limits are under [Where to run these prompts](#where-to-run-these-prompts). A browsable version with the clips playing inline is the [Seedance 2.5 prompt library on apimodels.app](https://apimodels.app/seedance-2-5-prompts).
+Disclosure: this collection is curated by [APIMODELS (`apimodels.app`)](https://apimodels.app), a multimodal AI creation studio, [Creator MCP platform (`/mcp`)](https://apimodels.app/mcp), and unified API offering [Seedance 2.5](https://apimodels.app/models/seedance-2.5) and [HappyWan / Wan 4.0 (`$0.045/s+` 10% off until Dec 14 — see head-to-head benchmark)](https://apimodels.app/happywan-vs-seedance-2-5) across zero-code browser Playgrounds, Claude/Cherry Studio MCP, and REST API; prices and limits are under [Where to run these prompts](#where-to-run-these-prompts). A browsable version with the clips playing inline is the [Seedance 2.5 prompt library on apimodels.app](https://apimodels.app/seedance-2-5-prompts).
 
 **[中文说明](./README.zh-CN.md)** · **[Browse the 9 showcased prompts](./prompts/GALLERY.md)** ·
 **[Full library: 789 prompts](./prompts/LIBRARY.md)** ·
