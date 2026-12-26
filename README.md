@@ -1,14 +1,19 @@
-# Awesome Seedance 2.5 Prompts
+# Awesome Seedance 2.5 & Seedance Series Prompts
 
-[![Gallery](https://img.shields.io/badge/Browse%20789%20prompts%20with%20video-F5FF60?labelColor=111)](https://apimodels.app/seedance-2-5-prompts)
-[![One API](https://img.shields.io/badge/Creator%20Studio%20%26%20API-190%2B%20models-3158E8)](https://apimodels.app/models)
-[![Seedance 2.5](https://img.shields.io/badge/Seedance%202.5%20live-from%20%240.120%2Fs-1f9e5f)](https://apimodels.app/models/seedance-2.5)
-[![Reference images](https://img.shields.io/badge/Reference%20images-from%20%240.01-8b5cf6)](#the-reference-images-have-to-come-from-somewhere)
+[![Seedance 2.6 Live](https://img.shields.io/badge/NEW%20Seedance%202.6%20%26%20Flash-40%20Multi--Shot%20Prompts-F5FF60?labelColor=111)](https://apimodels.app/seedance-2-6-prompts)
+[![Two-Stage Cost Guide](https://img.shields.io/badge/Two--Stage%20Mini%20%240.028%2Fs%20%E2%86%92%202.6-Save%2085%25-1f9e5f)](https://apimodels.app/compare/seedance-2-0-mini-fast-vs-seedance-2-6)
+[![Gallery](https://img.shields.io/badge/Browse%20789%20Seedance%202.5%20prompts-3158E8?labelColor=111)](https://apimodels.app/seedance-2-5-prompts)
+[![Full Series Pricing](https://img.shields.io/badge/Seedance%20Series%20Pricing-%240.0225%2Fs%20to%204K-8b5cf6)](https://apimodels.app/access/seedance-api-pricing)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-Awesome Seedance 2.5 Prompts is a library of **789 Seedance 2.5 video prompts**: 783 published by 199 creators on X and Civitai and quoted in full with credit and a link to the original post, plus 6 reconstructions written by us from finished clips. Nine of them are showcased below next to the clip each produced, followed by a prompting guide.
+> **Dec 2026 Seedance Series Update:** ByteDance **Seedance 2.6** (720p / 1080p / **native 4K**, 4–30s, up to 50 multimodal refs) and **Seedance 2.6 Flash** (`~$0.102/s` 720p · `~$0.207/s` 1080p — **50.6%–60.0% below EvoLink**) are now live alongside **Official Direct Seedance 2.0 Mini (`$0.028/s`, 20% below official)**, **Seedance 2.0 Fast (`$0.050/s`, 10% below official)**, and **Dreamina Seedance 2.0 Mini (`$0.0225/s` — `$0.11` per 5s clip inside the `$0.20` free sign-up credit)**:
+> - **[Seedance 2.6 & 2.6 Flash 40-Case Multi-Shot Prompt Gallery](https://apimodels.app/seedance-2-6-prompts)** · **[Open JSONL Dataset (`apimodels/seedance-2-6-prompts`)](https://github.com/apimodels/seedance-2-6-prompts)**
+> - **[Two-Stage Draft-to-Final Cost Architecture (`2.0 Mini $0.028/s` → `2.6 1080p/4K`, `-85%` Spend)](https://apimodels.app/compare/seedance-2-0-mini-fast-vs-seedance-2-6)**
+> - **[Full Seedance Series API Pricing (`2.6`, `2.6 Flash`, `2.5`, `2.0 Fast/Mini`)](https://apimodels.app/access/seedance-api-pricing)** · **[10-Tier Pricing vs EvoLink & Kie.ai](https://apimodels.app/compare/seedance-2-6-api-pricing)**
 
-Disclosure: this collection is curated by [APIMODELS (`apimodels.app`)](https://apimodels.app), a multimodal AI creation studio, [Creator MCP platform (`/mcp`)](https://apimodels.app/mcp), and unified API offering [Seedance 2.5](https://apimodels.app/models/seedance-2.5) and [HappyWan / Wan 4.0 (`$0.045/s+` 10% off until Dec 14 — see head-to-head benchmark)](https://apimodels.app/happywan-vs-seedance-2-5) across zero-code browser Playgrounds, Claude/Cherry Studio MCP, and REST API; prices and limits are under [Where to run these prompts](#where-to-run-these-prompts). A browsable version with the clips playing inline is the [Seedance 2.5 prompt library on apimodels.app](https://apimodels.app/seedance-2-5-prompts).
+Awesome Seedance 2.5 Prompts is a library of **789 Seedance 2.5 video prompts** (all directly reusable on `seedance-2.6` and `seedance-2.6-flash` on the same `POST /v1/video/generations` endpoint): 783 published by 199 creators on X and Civitai and quoted in full with credit and a link to the original post, plus 6 reconstructions written by us from finished clips. Nine of them are showcased below next to the clip each produced, followed by a prompting guide.
+
+Disclosure: this collection is curated by [APIMODELS (`apimodels.app`)](https://apimodels.app), a multimodal AI creation studio, [Creator MCP platform (`/mcp`)](https://apimodels.app/mcp), and unified API offering the full [Seedance 2.6 / 2.5 / 2.0 Series](https://apimodels.app/access/seedance-api-pricing) and [210+ multimodal models](https://apimodels.app/models) across zero-code browser Playgrounds, Claude/Cherry Studio MCP, ComfyUI nodes, and REST API; prices and limits are under [Where to run these prompts](#where-to-run-these-prompts). A browsable version with the clips playing inline is the [Seedance 2.5 prompt library on apimodels.app](https://apimodels.app/seedance-2-5-prompts).
 
 **[中文说明](./README.zh-CN.md)** · **[Browse the 9 showcased prompts](./prompts/GALLERY.md)** ·
 **[Full library: 789 prompts](./prompts/LIBRARY.md)** ·
